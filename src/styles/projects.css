@@ -1,0 +1,84 @@
+#proyectos {
+  padding: 5rem 2rem;
+  background: #1a1a1a; /* fondo de sección oscuro */
+  min-height: 100vh;
+}
+
+#proyectos h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #00ffe7; /* título turquesa */
+  font-size: 2.2rem;
+  position: relative;
+  font-weight: 700;
+}
+
+#proyectos h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #0072ff; /* línea de acento azul */
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.grid-proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.proyecto {
+  background: rgba(255,255,255,0.05); /* tarjeta semi-transparente */
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,255,231,0.2);
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.proyecto:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0,255,231,0.4);
+  background: rgba(255,255,255,0.08);
+}
+
+.proyecto img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(0,255,231,0.2);
+}
+
+.proyecto h3 {
+  margin: 0.5rem 0;
+  color: #00ffe7;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.proyecto p {
+  color: #cfcfcf;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.proyecto .btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.4rem;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.proyecto .btn:hover {
+  background: linear-gradient(45deg, #00ffe7, #00c6ff);
+  transform: scale(1.05);
+}

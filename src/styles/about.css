@@ -1,0 +1,32 @@
+#sobre-mi {
+  padding: 5rem 2rem;
+  max-width: 100%;
+  margin: auto;
+  text-align: center;
+  background: #0d0d0d; /* fondo oscuro */
+  box-shadow: 0 8px 20px rgba(0,255,231,0.2);
+}
+
+#sobre-mi h2 {
+  margin-bottom: 2rem;
+  color: #00ffe7; /* título turquesa */
+  font-size: 2.2rem;
+  font-weight: 700;
+  position: relative;
+}
+
+#sobre-mi h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #0072ff; /* línea de acento azul */
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+#sobre-mi p {
+  font-size: 1.1rem;
+  color: #cfcfcf;
+  line-height: 1.8;
+}
